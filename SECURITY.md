@@ -8,11 +8,10 @@ case; please upgrade before reporting when possible.
 
 ## Reporting a Vulnerability
 
-Report suspected vulnerabilities privately to
-[security@jetbrains.com](mailto:security@jetbrains.com). If your report
-contains sensitive details, encrypt it with the [JetBrains Security PGP
-key][pgp-key]. Do not open a public issue or discussion for a suspected
-vulnerability.
+Please report security issues to our [issue tracker](https://youtrack.jetbrains.com),
+setting the issue type to "Security Problem". See our [Coordinated Disclosure
+Policy][coordinated-disclosure] for details. Do not open a public issue or
+discussion for a suspected vulnerability.
 
 Please include:
 
@@ -48,4 +47,3 @@ dependency vulnerabilities to their upstream project as well.
 
 [coordinated-disclosure]: https://www.jetbrains.com/legal/docs/terms/coordinated-disclosure/
 [issues]: https://github.com/JetBrains-Research/opake/issues
-[pgp-key]: https://www.jetbrains.com/privacy-security/
